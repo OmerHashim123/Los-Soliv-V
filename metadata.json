@@ -1,0 +1,6 @@
+{
+  "name": "Los Solis V",
+  "description": "Sun-drenched 3D open-world action sandbox set in Los Solis—drive exotic sports cars, evade five-star police pursuits, hit coastal stunt ramps, and complete street missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
